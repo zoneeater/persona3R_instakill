@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Version>1.7.0</Version>
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+  <!-- Reloaded's own DLLs are supplied by the mod loader at runtime, so they are only needed to compile. -->
+  <PropertyGroup Condition="'$(ReloadedRefs)' != ''">
+    <UseLocalRefs>true</UseLocalRefs>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(UseLocalRefs)' == 'true'">
+    <Reference Include="$(ReloadedRefs)/Reloaded.Mod.Interfaces.dll" Private="false" />
+    <Reference Include="$(ReloadedRefs)/Reloaded.Hooks.Definitions.dll" Private="false" />
+    <Reference Include="$(ReloadedRefs)/Reloaded.Hooks.ReloadedII.Interfaces.dll" Private="false" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(UseLocalRefs)' != 'true'">
+    <PackageReference Include="Reloaded.Mod.Interfaces" Version="2.3.0" ExcludeAssets="runtime" />
+    <PackageReference Include="Reloaded.SharedLib.Hooks" Version="1.9.0" ExcludeAssets="runtime" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="signatures.txt" LogicalName="signatures.txt" />
+    <EmbeddedResource Include="kill.wav" LogicalName="kill.wav" />
+    <EmbeddedResource Include="takeover.wav" LogicalName="takeover.wav" />
+    <None Update="ModConfig.json;Preview.png" CopyToOutputDirectory="Always" />
+  </ItemGroup>
+</Project>
