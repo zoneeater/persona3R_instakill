@@ -4,6 +4,8 @@ A mod for the PC (Steam) version of Persona 3 Reload. Sprint into a weak Shadow 
 
 You still get what the battle would have paid: EXP, yen and item drops, using the game's own rules.
 
+**Also on [Nexus Mods](https://www.nexusmods.com/persona3reload/mods/135).**
+
 ![The settings menu](docs/menu.png)
 
 ## What it does
@@ -43,7 +45,7 @@ If the mod can't run on your version, it says so in its log and the game plays a
 ## Install
 
 1. **Back up your save files.**
-2. Download [`p3rpc.instakill.zip`](download/p3rpc.instakill.zip).
+2. Download [`p3rpc.instakill.zip`](download/p3rpc.instakill.zip) from here, or get it from [Nexus Mods](https://www.nexusmods.com/persona3reload/mods/135?tab=files).
 3. Unzip it into the `Mods` folder inside your Reloaded-II folder. You should end up with `Mods/p3rpc.instakill/ModConfig.json`.
 4. Open Reloaded-II, add `P3R.exe` if it isn't there yet, and tick **Insta-Kill** in its mod list.
 5. Start the game from Reloaded-II.
