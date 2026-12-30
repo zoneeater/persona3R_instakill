@@ -35,6 +35,11 @@ Gatekeepers, other bosses and the Reaper always start a normal battle.
 
 If the mod can't run on your version, it says so in its log and the game plays as normal. If you try an untested version, please report how it went.
 
+### With other mods
+
+- Other mods may change the same functions first. Since 1.7.1 the mod accepts that instead of switching itself off.
+- Checked against the source code of P3RFix, Costume Framework, Unreal Essentials and the FeMC project, and found no conflicts. It has not been played with them installed.
+
 ## Install
 
 1. **Back up your save files.**
@@ -92,6 +97,11 @@ Without `ReloadedRefs`, the project gets the same files from NuGet instead. That
 The result is in `bin/Release/net8.0`. Copy `p3rpc.instakill.dll`, `p3rpc.instakill.deps.json`, `ModConfig.json` and `Preview.png` into `Mods/p3rpc.instakill`.
 
 The addresses the mod uses in the game are in `GameBuild.cs`. On any other build, `Signatures.cs` finds them again using the code patterns in `signatures.txt`. If a game update breaks the mod, the log names the functions it could not find, and those patterns need updating.
+
+## Changes
+
+- **1.7.1:** No longer switches itself off when another mod has already changed one of three small functions it uses.
+- **1.7.0:** First public version.
 
 ## Licence and credits
 

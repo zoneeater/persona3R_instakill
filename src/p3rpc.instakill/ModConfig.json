@@ -2,7 +2,7 @@
   "ModId": "p3rpc.instakill",
   "ModName": "Insta-Kill",
   "ModAuthor": "zoneeater",
-  "ModVersion": "1.7.0",
+  "ModVersion": "1.7.1",
   "ModDescription": "Sprint into weak Shadows in Tartarus to defeat them without a battle. EXP, yen and items included. Press F7 in game for settings.",
   "ModDll": "p3rpc.instakill.dll",
   "ModIcon": "Preview.png",

@@ -84,9 +84,12 @@ public static unsafe class GameBuild
     public static List<uint> Missing(byte* exe)
     {
         var bad = Hooked.Concat(Called).Where(f => !AreFunctionStarts(exe, f)).ToList();
-        foreach (var (rva, bytes) in Small) if (!new ReadOnlySpan<byte>(exe + rva, bytes.Length).SequenceEqual(bytes)) bad.Add(rva);
+        foreach (var (rva, bytes) in Small) if (!IsHooked(exe + rva) && !new ReadOnlySpan<byte>(exe + rva, bytes.Length).SequenceEqual(bytes)) bad.Add(rva);
         return bad;
     }
+
+    /// <summary>Another mod got here first: the function now starts with one of the jumps hooks are made of. Calling or hooking it still works.</summary>
+    private static bool IsHooked(byte* f) => f[0] == 0xE9 || (f[0] == 0xFF && (f[1] == 0x24 || f[1] == 0x25)) || (f[0] == 0x48 && f[1] == 0xFF && f[2] == 0x25) || ((f[0] == 0x48 || f[0] == 0x49) && f[1] >= 0xB8 && f[1] <= 0xBF);
 
     public const uint NoDashFlag = 0x40000075;
     public static uint DungeonGlobal = 0x5687C10;        // AFldDungeonBase*
