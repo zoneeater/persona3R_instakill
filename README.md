@@ -1,3 +1,5 @@
+![Insta-Kill for Persona 3 Reload](docs/banner.png)
+
 # Persona 3 Reload Insta-Kill
 
 A mod for the PC (Steam) version of Persona 3 Reload. Sprint into a weak Shadow in Tartarus and it dies on the spot, with no battle, much like the insta-kill in Persona 5 Royal.
@@ -5,8 +7,6 @@ A mod for the PC (Steam) version of Persona 3 Reload. Sprint into a weak Shadow 
 You still get what the battle would have paid: EXP, yen and item drops, using the game's own rules.
 
 **Also on [Nexus Mods](https://www.nexusmods.com/persona3reload/mods/135).**
-
-![The settings menu](docs/menu.png)
 
 ## What it does
 
@@ -40,6 +40,7 @@ If the mod can't run on your version, it says so in its log and the game plays a
 ### With other mods
 
 - Other mods may change the same functions first. Since 1.7.1 the mod accepts that instead of switching itself off.
+- Works with [Party Swap](https://github.com/zoneeater/persona3R_partyswap), tested in the game.
 - Checked against the source code of P3RFix, Costume Framework, Unreal Essentials and the FeMC project, and found no conflicts. It has not been played with them installed.
 
 ## Install
@@ -57,6 +58,8 @@ To remove the mod, untick it in Reloaded-II or delete its folder.
 ## Settings
 
 Press **F7** in the game, or click in both controller sticks. Use up and down to pick a line, and left and right to change it.
+
+![The settings menu](docs/menu.png)
 
 | Setting | Default | What it does |
 | --- | --- | --- |
